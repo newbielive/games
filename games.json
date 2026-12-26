@@ -1,0 +1,23 @@
+
+{
+  "games": [
+    {
+      "title": "Oneshot",
+      "path": "./games/Oneshot/Oneshot/index.html",
+      "cover": "./covers/Oneshot.jpg",
+      "category": "RPG"
+    },
+    {
+      "title": "Chess",
+      "path": "./games/chess/chess.html",
+      "cover": "./covers/chess.png",
+      "category": "Board Games"
+    },
+    {
+      "title": "2048",
+      "path": "./games/2048/index.html",
+      "cover": "./covers/placeholder.png",
+      "category": "Puzzle"
+    }
+  ]
+}
